@@ -1,0 +1,4 @@
+FILE="D:\DADSML\Jaffleshop-PowerBIDashboard-Oracle\Assests\DB\jaffleshop_db.dmp"
+LOG="D:\DADSML\Jaffleshop-PowerBIDashboard-Oracle\Assests\DB\exp_jaffleshop_db.log"
+OWNER=('JAFFLESHOP')
+FEEDBACK=1000
